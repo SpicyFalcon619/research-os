@@ -14,6 +14,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-2157-108X"
     affiliation: "United International University, Dhaka, Bangladesh"
 version: 1.0.0
+doi: 10.5281/zenodo.24794310
 date-released: "2026-12-04"
 license: MIT
 repository-code: "https://github.com/SpicyFalcon619/research-os"

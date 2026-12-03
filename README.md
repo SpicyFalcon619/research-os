@@ -1,5 +1,7 @@
 # Research Learning Workspace
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24794310.svg)](https://doi.org/10.5281/zenodo.24794310)
+
 ## 1. Purpose
 
 This is a general-purpose workspace for learning how to find, read, understand, organize, evaluate, and eventually write about academic papers. It is built for a Computer Science undergraduate interested in AI and Data Science who is new to research.
@@ -177,3 +179,11 @@ You do not need to choose a topic.
 - **Back up your notes.** They are your own work and the main product of this workspace. If this folder is a Git repository, commit regularly and push to a remote.
 - `.gitignore` does not remove files Git already tracks. If you committed a PDF earlier, it stays in history until you remove it deliberately.
 - Never store secrets, API keys, or passwords in this folder.
+
+## 14. How to cite
+
+If you use this workspace in your own learning or teaching, you can cite it. The DOI `10.5281/zenodo.24794310` always points to the latest version; the version below has its own DOI.
+
+> Hossain, A. M. (2026). *research-os: a beginner-friendly workspace for learning to find, read and evaluate research papers* (v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24794311
+
+GitHub shows a "Cite this repository" button from `CITATION.cff`.
