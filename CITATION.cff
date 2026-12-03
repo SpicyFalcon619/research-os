@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this workspace in your own learning or teaching, please cite it using the metadata below."
+type: software
+title: "research-os: a beginner-friendly workspace for learning to find, read and evaluate research papers"
+abstract: >-
+  A general-purpose workspace for an undergraduate who is new to research. It gives a structure for
+  triaging papers, reading them with the three-pass method, writing notes in your own words,
+  keeping a literature matrix and syncing a reading list from Zotero. An AI assistant (Claude Code)
+  acts as a mentor under written rules and does not write the notes for you. It is a learning
+  workspace and a set of small scripts, not a research result.
+authors:
+  - family-names: Hossain
+    given-names: Ahmad Maruf
+    orcid: "https://orcid.org/0009-0007-2157-108X"
+    affiliation: "United International University, Dhaka, Bangladesh"
+version: 1.0.0
+date-released: "2026-12-04"
+license: MIT
+repository-code: "https://github.com/SpicyFalcon619/research-os"
+keywords:
+  - research workflow
+  - paper reading
+  - literature review
+  - Zotero
+  - learning
+  - education
+  - Claude Code
