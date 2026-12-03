@@ -1,6 +1,6 @@
 # Research Learning Workspace
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24794310.svg)](https://doi.org/10.5281/zenodo.24794310)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24794310-0A7BBB)](https://doi.org/10.5281/zenodo.24794310)
 
 ## 1. Purpose
 
